@@ -1,0 +1,18 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# VS Code settings
+.vscode/
